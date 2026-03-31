@@ -1,0 +1,5 @@
+{
+  "name": "Cineclube",
+  "description": "Um cineclube completo com busca de filmes via TMDB, coleções personalizadas e curadoria.",
+  "requestFramePermissions": []
+}
